@@ -63,8 +63,17 @@ body { background: var(--ds-page); }
 .tilawa-player .tilawa-icon:disabled { opacity:.4; cursor:default; }
 .tilawa-end { margin:0; }
 .tilawa-player .tilawa-error a { color:inherit; text-decoration:underline; }
+.tilawa-credit { box-sizing:border-box; width:100%; max-width:512px; margin:12px auto 0; padding:16px 14px; border-top:2px solid #bc9c54; background:#103c30; color:#d9e8e2; text-align:center; font:12px/1.8 'Noto Sans Arabic',Tahoma,Arial,sans-serif; }
+.tilawa-credit p { margin:2px 0; }
+.tilawa-contact { display:flex; align-items:center; justify-content:center; gap:10px; margin-top:8px; }
+.tilawa-facebook { display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:50%; background:#1877f2; box-shadow:0 2px 6px #0004; }
+.tilawa-facebook svg { display:block; }
 </style></head>
-<body><div id="root"></div><script>(()=>{var $m=Object.create;var Jc=Object.defineProperty;var Fm=Object.getOwnPropertyDescriptor;var km=Object.getOwnPropertyNames;var Im=Object.getPrototypeOf,Pm=Object.prototype.hasOwnProperty;var pt=(l,t)=>()=>{try{return t||l((t={exports:{}}).exports,t),t.exports}catch(a){throw t=0,a}};var ld=(l,t,a,u)=>{if(t&&typeof t=="object"||typeof t=="function")for(let n of km(t))!Pm.call(l,n)&&n!==a&&Jc(l,n,{get:()=>t[n],enumerable:!(u=Fm(t,n))||u.enumerable});return l};var On=(l,t,a)=>(a=l!=null?$m(Im(l)):{},ld(t||!l||!l.__esModule?Jc(a,"default",{value:l,enumerable:!0}):a,l));var u0=pt(p=>{"use strict";/**
+<body><div id="root"></div><footer class="tilawa-credit" dir="rtl" aria-label="التواصل وحقوق التطبيق">
+<p>لا تنسونا من صالح دعواتكم</p>
+<p>جميع الحقوق محفوظة للمطور Gaser Madi</p>
+<div class="tilawa-contact"><span>للتواصل</span><a class="tilawa-facebook" href="https://www.facebook.com/jasser.mady" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك"><svg viewBox="0 0 24 24" width="22" height="22" fill="#fff" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a></div>
+</footer><script>(()=>{var $m=Object.create;var Jc=Object.defineProperty;var Fm=Object.getOwnPropertyDescriptor;var km=Object.getOwnPropertyNames;var Im=Object.getPrototypeOf,Pm=Object.prototype.hasOwnProperty;var pt=(l,t)=>()=>{try{return t||l((t={exports:{}}).exports,t),t.exports}catch(a){throw t=0,a}};var ld=(l,t,a,u)=>{if(t&&typeof t=="object"||typeof t=="function")for(let n of km(t))!Pm.call(l,n)&&n!==a&&Jc(l,n,{get:()=>t[n],enumerable:!(u=Fm(t,n))||u.enumerable});return l};var On=(l,t,a)=>(a=l!=null?$m(Im(l)):{},ld(t||!l||!l.__esModule?Jc(a,"default",{value:l,enumerable:!0}):a,l));var u0=pt(p=>{"use strict";/**
  * @license React
  * react.production.js
  *
@@ -178,4 +187,4 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
-</html>
+    </html>
